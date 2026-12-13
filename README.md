@@ -66,11 +66,41 @@
 
 Airdrop Terverifikasi Safety Checks provides Indonesian-language education and verification tools for cryptocurrency airdrops. Users can check official sources, on‑chain contracts, and wallet security before claiming an airdrop, helping to avoid scams and fraudulent offers. The service offers detailed guides, verification checklists, and real‑time safety assessments for airdrop participants.
 
-**Areas:** Company
+**Areas:** Company · Crypto · Airdrop · Security · Indonesia
 
 ## Airdrop Terverifikasi Safety Checks on APIs.io
 
 Everything profiled for Airdrop Terverifikasi Safety Checks is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/airdropterverifikasi-com/](https://apis.io/providers/airdropterverifikasi-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [Airdrop Terverifikasi Safety Checks Bsc API](https://apis.io/apis/airdropterverifikasi-com/airdropterverifikasi-com-bsc-api/) — The bsc API from Airdrop Terverifikasi Safety Checks, for bsc.
+- [Airdrop Terverifikasi Safety Checks Health API](https://apis.io/apis/airdropterverifikasi-com/airdropterverifikasi-com-health-api/) — The Health API from Airdrop Terverifikasi Safety Checks, for health.
+- [Airdrop Terverifikasi Safety Checks Pembayaran API](https://apis.io/apis/airdropterverifikasi-com/airdropterverifikasi-com-pembayaran-api/) — The Pembayaran API from Airdrop Terverifikasi Safety Checks, for pembayaran.
+- [Airdrop Terverifikasi Safety Checks Phishing API](https://apis.io/apis/airdropterverifikasi-com/airdropterverifikasi-com-phishing-api/) — The phishing API from Airdrop Terverifikasi Safety Checks, for phishing.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Airdrop Terverifikasi Safety Checks Agentic Access](https://apis.io/agentic-access/airdropterverifikasi-com/airdropterverifikasi-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Airdrop Terverifikasi Safety Checks API Rules](https://apis.io/rules/airdropterverifikasi-com/airdropterverifikasi-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Airdrop Terverifikasi Safety Checks Authentication](https://apis.io/security/airdropterverifikasi-com/airdropterverifikasi-com-authentication/)
+- [Airdrop Terverifikasi Safety Checks Domain Security](https://apis.io/security/airdropterverifikasi-com/airdropterverifikasi-com-domain-security/)
 
 ## Where to find this API
 
@@ -81,10 +111,55 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://airdropterverifikasi.com/kategori/panduan-airdrop-untuk-pemula.html)
 - [API reference](https://api.airdropterverifikasi.com/openapi.json)
 - [Support](https://airdropterverifikasi.com/kontak.html)
+- [Privacy policy](https://airdropterverifikasi.com/kebijakan-privasi.html)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/airdropterverifikasi-com/](https://apis.io/providers/airdropterverifikasi-com/).
+**Kin Score 38.9** — thin · rubric 0.30.0 · scored 2026-12-13
+
+| Facet | Score |
+|---|---|
+| Discoverability | 68.3 |
+| Contract quality | 47.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 45.2 |
+| Access clarity | 8.5 |
+
+**Agent readiness 26.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/airdropterverifikasi-com/](https://apis.io/providers/airdropterverifikasi-com/).
 
 ## How this profile is made
 
